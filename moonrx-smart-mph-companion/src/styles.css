@@ -1,0 +1,217 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #090b14;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+}
+
+@layer components {
+  .glass-card {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.075);
+    border-radius: 24px;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.18);
+    backdrop-filter: blur(20px);
+  }
+
+  .theme-light .glass-card {
+    border-color: rgba(15, 23, 42, 0.1);
+    background: rgba(255, 255, 255, 0.78);
+    box-shadow: 0 20px 60px rgba(148, 163, 184, 0.22);
+  }
+
+  .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    border-radius: 1rem;
+    padding: 0.8rem 0.9rem;
+    color: rgba(255, 255, 255, 0.68);
+    transition: 180ms ease;
+  }
+
+  .nav-link:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+  }
+
+  .theme-light .nav-link {
+    color: rgba(15, 23, 42, 0.68);
+  }
+
+  .mobile-nav {
+    display: flex;
+    min-height: 54px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.2rem;
+    border-radius: 1rem;
+    color: rgba(255, 255, 255, 0.58);
+    font-size: 0.68rem;
+  }
+
+  .theme-light .mobile-nav {
+    color: rgba(15, 23, 42, 0.58);
+  }
+
+  .icon-button {
+    display: inline-grid;
+    min-width: 44px;
+    min-height: 44px;
+    place-items: center;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    transition: 180ms ease;
+  }
+
+  .icon-button:hover {
+    border-color: rgba(216, 154, 174, 0.55);
+    transform: translateY(-1px);
+  }
+
+  .theme-light .icon-button {
+    border-color: rgba(15, 23, 42, 0.1);
+    background: rgba(255, 255, 255, 0.9);
+    color: #0f172a;
+  }
+
+  .primary-button,
+  .secondary-button {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 999px;
+    padding: 0.7rem 1rem;
+    font-weight: 700;
+    transition: 180ms ease;
+  }
+
+  .primary-button {
+    background: #d89aae;
+    color: #090b14;
+    box-shadow: 0 16px 44px rgba(216, 154, 174, 0.25);
+  }
+
+  .primary-button:hover {
+    background: #e4b2b2;
+    transform: translateY(-1px);
+  }
+
+  .primary-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.45;
+    transform: none;
+  }
+
+  .secondary-button {
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.06);
+    color: #fff;
+  }
+
+  .theme-light .secondary-button {
+    border-color: rgba(15, 23, 42, 0.1);
+    background: #fff;
+    color: #0f172a;
+  }
+
+  .form-input {
+    width: 100%;
+    border-radius: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(0, 0, 0, 0.14);
+    padding: 0.8rem 1rem;
+    color: #fff;
+    outline: none;
+  }
+
+  .form-input::placeholder {
+    color: rgba(255, 255, 255, 0.35);
+  }
+
+  .form-input:focus {
+    border-color: rgba(216, 154, 174, 0.75);
+  }
+
+  .theme-light .form-input {
+    border-color: rgba(15, 23, 42, 0.1);
+    background: #fff;
+    color: #0f172a;
+  }
+
+  .theme-light .form-input::placeholder {
+    color: rgba(71, 85, 105, 0.55);
+  }
+
+  .page-title {
+    margin-top: 0.35rem;
+    color: #fff;
+    font-size: clamp(2rem, 3vw, 3.25rem);
+    font-weight: 750;
+    line-height: 1.08;
+  }
+
+  .theme-light .page-title {
+    color: #0f172a;
+  }
+
+  .section-title {
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 720;
+  }
+
+  .theme-light .section-title {
+    color: #0f172a;
+  }
+
+  .eyebrow {
+    color: #f2cec5;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+
+  .theme-light .eyebrow {
+    color: #9f4966;
+  }
+
+  .particle {
+    position: absolute;
+    width: 3px;
+    height: 3px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.72);
+  }
+
+  .theme-light .particle {
+    background: rgba(216, 154, 174, 0.35);
+  }
+}
